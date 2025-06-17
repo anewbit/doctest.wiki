@@ -6,7 +6,9 @@
 | 扣子罗盘 SDK for Go | [https://github.com/coze-dev/cozeloop-go](https://github.com/coze-dev/cozeloop-go) | [快速开始](unknown) |
 | 扣子罗盘 SDK for Python | https://github.com/coze-dev/cozeloop-python | [快速开始](unknown) |
 | 扣子罗盘 SDK for Node.js | https://github.com/coze-dev/cozeloop-js | [快速开始](unknown) |
+
 扣子罗盘三个语言的 [SDK](https://loop.coze.cn/open/docs/cozeloop/sdk) 均适用于商业版和社区版。对于社区版，开发者只需要初始化时修改以下配置：
+
 | **参数** | **说明** |
 | --- | --- |
 | `APIBaseURL` | 扣子罗盘社区版部署的后端地址。 |
