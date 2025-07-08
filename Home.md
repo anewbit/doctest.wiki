@@ -1,1 +1,7 @@
-Welcome to the doctest wiki!
+**CozeLoop Community**
+
+**Next generation AI Agent Optimization Platform**
+
+[**What is CozeLoop**](1.-What-is-Coze-Studio) | [**Quick Start**](Quick-start)
+
+![image](https://github.com/user-attachments/assets/afca7546-58aa-4944-a5a6-bcb46a6bbd62)
