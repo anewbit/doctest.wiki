@@ -6,6 +6,6 @@ Home
 * [项目配置](https://github.com/anewbit/doctest/wiki/zh_cn/3.-系统架构) | [Project Configuration](https://github.com/anewbit/doctest/wiki/zh_cn/3.-系统架构)
    * [模型配置](https://github.com/anewbit/doctest/wiki/zh_cn/5.-模型配置) | [Model Configuration](https://github.com/anewbit/doctest/wiki/zh_cn/5.-模型配置)
    * [插件配置](https://github.com/anewbit/doctest/wiki/zh_cn/6.-代码开发与测试) | [Plugin Configuration](https://github.com/anewbit/doctest/wiki/zh_cn/6.-代码开发与测试)
-   * 基础组件配置 | Basic Configuration
+   * [基础组件配置](https://github.com/anewbit/doctest/wiki/zh_cn/7.-基础组件配置) | [Basic Configuration](https://github.com/anewbit/doctest/wiki/zh_cn/7.-基础组件配置)
 
 
