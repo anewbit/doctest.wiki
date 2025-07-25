@@ -2,23 +2,7 @@
 
 # 叫什么呢
 
-<div align="center">
-<h1>CozeLoop 社区版</h1>
-<p><strong> AI Agent 开发与运维的平台级解决方案</strong></p>
-<p>
-  <a href="#CozeLoop 能做什么？">CozeLoop </a> •
-  <a href="#功能清单">功能清单</a> •
-  <a href="#快速开始">快速开始</a> •
-  <a href="#开发指南">开发指南</a>
-</p>
-<p>
-  <img alt="License" src="https://img.shields.io/badge/license-apache2.0-blue.svg">
-  <img alt="Go Version" src="https://img.shields.io/badge/go-%3E%3D%201.23.4-blue">
-</p>
 
-[English](README.md) | 中文
-
-</div>
 
 ## 什么是 CozeLoop 
 
